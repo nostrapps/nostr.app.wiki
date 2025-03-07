@@ -6,6 +6,8 @@ Nostr.App is a collection of web applications built on the Nostr protocol, desig
 
 The system consists of multiple standalone web applications that share common components, authentication mechanisms, and storage solutions. Each application serves a specific purpose while maintaining a consistent user experience and leveraging the same underlying infrastructure.
 
+Demo: https://nostr.app/
+
 ## 2. System Overview
 
 ### 2.1 Core Concept
